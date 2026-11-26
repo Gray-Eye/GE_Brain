@@ -1,0 +1,15 @@
+# Local-only: this project is private until released.
+# The entries below keep machine state and secrets out of any repository.
+
+secrets.env
+*.key
+*.pem
+
+Thumbs.db
+.DS_Store
+
+__pycache__/
+*.py[cod]
+.venv/
+
+~$*
