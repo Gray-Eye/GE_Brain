@@ -1,0 +1,15 @@
+[run]
+omit =
+    */tests/*
+    */__init__.py
+    main.py
+
+[report]
+exclude_lines =
+    if __name__ == "__main__":
+    pragma: no cover
+    pass
+    raise NotImplementedError
+
+[html]
+directory = coverage_html

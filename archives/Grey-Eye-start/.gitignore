@@ -1,0 +1,42 @@
+# Environment
+.env
+
+# Data (session logs, databases)
+data/*
+!data/.gitkeep
+!data/knowledge/
+data/knowledge/*
+!data/knowledge/.gitkeep
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# ML models (downloaded weights)
+models/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test artifacts
+.coverage
+htmlcov/
+coverage_html/
+.pytest_cache/
+
+# Backups
+backups/
+
+# Hardware
+.hardware_id

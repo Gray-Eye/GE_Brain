@@ -1,0 +1,14 @@
+# Core
+ollama>=0.4.0
+python-dotenv>=1.0.0
+psutil>=5.9.0
+
+# PDF support
+pypdf>=5.0.0
+
+# RAG (optional — FAISS + embeddings)
+numpy>=1.24.0
+
+# Optional: sentence-transformers, faiss-cpu, pandas
+# Install for RAG support:
+#   pip install sentence-transformers faiss-cpu pandas
